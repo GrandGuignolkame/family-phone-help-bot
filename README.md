@@ -38,7 +38,7 @@ Family members email a dedicated address. The bot reads the question, looks up t
 
 各項目の最後に、公式ヘルプへのリンクを付けています。
 
-案内ページ：https://cursor.com/canvas/store-2a4c2b4e-0444-49ad-a869-c515b699073b/e8ddbc6a-944d-4618-8257-c9672103b210
+案内ページ：https://misty-otter-ma2hf3.pages.grok.bot/
 
 ## 実際の例
 
